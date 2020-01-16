@@ -6,7 +6,7 @@ Un sondage est composé :
 * d'une question principale
 * d'une liste de proposition
 
-Les utilisateurs ont la possibilité de répondre à une des propositions et peut voir les résultats du sondage.
+Les utilisateurs ont la possibilité de répondre à une des propositions et peuvent voir les résultats du sondage.
 
 Il sera possible de rechercher les questionnaires via une barre de recherche sur le site.
 
