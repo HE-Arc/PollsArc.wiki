@@ -17,3 +17,6 @@ Différentes statistiques seront proposées sur les différents questionnaires, 
 * Possibilité de préciser la durée de vie d'un questionnaire (il n'est pas supprimé, mais l'on ne plus y participer)
 * Possibilité d'ajouter des tags aux sondages publics
 * Utilisation des web socket pour avoir les résultats en direct
+
+## Schéma base de données
+![image](https://user-images.githubusercontent.com/15814181/72531126-23b8e080-3871-11ea-8bec-f9c602f1aee8.png)
