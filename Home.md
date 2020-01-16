@@ -10,4 +10,9 @@ Les utilisateurs ont la possibilité de répondre à une des propositions et peu
 
 Il sera possible de rechercher les questionnaires via une barre de recherche sur le site.
 
-Différentes statistiques seront proposées sur les différents questionnaires, tels que des graphes.
+Différentes statistiques seront proposées sur les différents questionnaires, tels que des graphes (camembert, histogramme).
+
+**Objectifs supplémentaires :**
+
+* Possibilité de préciser la durée de vie d'un questionnaire (il n'est pas supprimé, mais l'on ne plus y participer)
+* Possibilité d'ajouter des tags aux sondages publics
