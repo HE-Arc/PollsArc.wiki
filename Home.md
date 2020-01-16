@@ -20,3 +20,4 @@ Différentes statistiques seront proposées sur les différents questionnaires, 
 
 ## Schéma base de données
 ![image](https://user-images.githubusercontent.com/15814181/72531126-23b8e080-3871-11ea-8bec-f9c602f1aee8.png)
+[bdd.zip](https://github.com/HE-Arc/PollsArc/files/4071664/bdd.zip)
