@@ -1,7 +1,7 @@
 # Guide utilisateur
 ## Page d’accueil
 
-La page d’accueil du site contient une barre de recherche qui permet de rechercher un questionnaire à partir de son nom. Seul les questionnaires publics peuvent être recherchés. 
+La page d’accueil du site contient une barre de recherche qui permet de rechercher un questionnaire à partir de son nom. Seul les questionnaires publics peuvent être recherchés. Pour retrouver un questionnaire privé, il se trouvera sur votre profil utilisateur si vous en êtes le propriétaire ou un invité.
 
 En dessous de la barre de recherche, se trouve les 5 derniers questionnaire publiques créés sur le site. 
 
@@ -15,14 +15,14 @@ Pour la création de compte, il vous est demandé d'indiquer :
 * Un mot de passe
 
 ## Page de connexion
-Sur la page de connexion il est simplement demandé de rentrer le nom d'utilisateur et le mot de passe.
+Sur la page de connexion il est simplement demandé de rentrer son nom d'utilisateur et son mot de passe.
 
 ## Création d'un questionnaire
 Une fois sur la page de création de questionnaire, vous devrez d'abord indiqué si le questionnaire sera publique ou non. Si vous désirez faire un questionnaire privé, il vous sera demandé d'ajouter des utilisateurs du site. Rentrez alors le nom de l'utilisateur dans la barre de recherche et une fois trouvé cliquez sur le nom pour l'ajouter. Vous pouvez supprimer un utilisateur ajouté en cliquant sur la petite croix à coté de son nom.
 
 Un questionnaire publique sera accessible par tous les utilisateurs authentifiés. Au contraire, un questionnaire privé est accessible seulement par le créateur du questionnaire ainsi que les utilisateurs qu'il aura invités. 
 
-Deuxièmement veuillez indiquer le nom de votre questionnaire. C'est ce nom qui sera utilisé pour la recherche des questionnaires.
+Deuxièmement, veuillez indiquer le nom de votre questionnaire. C'est ce nom qui sera utilisé pour la recherche des questionnaires.
 
 Par la suite, indiquez la description du questionnaire et sa date d'expiration. Une fois la date du questionnaire expiré, aucune réponse ne pourra être ajouté au questionnaire mais il sera encore consultable par les utilisateurs. 
 
@@ -37,7 +37,7 @@ Premièrement la page de questionnaire indique :
 * Le propriétaire ainsi que sa photo de profil
 * la date d'expiration
 
-En dessous, sont proposés les propositions. Chaque utilisateurs a la possibilité de répondre une seul fois à chaque questionnaire qu'il soit public ou privé. 
+En dessous, sont proposés les propositions. Chaque utilisateur a la possibilité de répondre une seule fois à chaque questionnaire qu'il soit public ou privé. 
 
 Un graphique indique les propositions sélectionnées par les autres utilisateurs. 
 
